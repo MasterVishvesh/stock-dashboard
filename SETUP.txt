@@ -1,0 +1,20 @@
+Stock dashboard (Next.js / Node.js)
+===================================
+
+This project is JavaScript/TypeScript on Node.js. Dependency isolation is handled by npm:
+  npm install
+creates a local node_modules folder (similar in spirit to a Python virtualenv, but for Node).
+
+There is no Python virtualenv here unless you add Python tools later.
+
+Recommended Node version: 20+ (see .nvmrc). If you use nvm-windows or nvm:
+  nvm install
+  nvm use
+
+Run the app:
+  npm run dev
+Open http://localhost:3000
+
+Production:
+  npm run build
+  npm start
